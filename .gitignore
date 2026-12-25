@@ -1,0 +1,15 @@
+# 只跟踪发布所需的文件，隔离本机设置和检测记录
+/*
+!/.gitignore
+!/README.md
+!/skills/
+!/tests/
+/skills/*
+!/skills/codex-model-check/
+/skills/codex-model-check/*
+!/skills/codex-model-check/SKILL.md
+!/skills/codex-model-check/scripts/
+/skills/codex-model-check/scripts/*
+!/skills/codex-model-check/scripts/check.mjs
+/tests/*
+!/tests/check.test.mjs
